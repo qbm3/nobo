@@ -15,7 +15,7 @@
   const favs = new Set(load('nobo-favs', all.filter(p => p.fav).map(p => p.id)));
   const cart = new Map(load('nobo-cart', []).filter(([id]) => find(id)));
 
-  const photo = p => `<img src="${src(p)}" width="${p.w}" height="${p.h}" alt="" loading="lazy" draggable="false">`;
+  const photo = p => `<img src="${src(p)}" width="${p.w}" height="${p.h}" alt="" loading="lazy" draggable="false"${p.y ? ` style="align-self:start;margin-top:${p.y}px"` : ''}>`;
   const price = p => `<span class="price">${icon('naira')}${money(p.price)}</span>`;
   const cartDot = p => `<button class="dot dot--cart" type="button" data-add="${p.id}" aria-label="Add ${p.name.replace(/"/g, '&quot;')} to cart">${icon('cart')}</button>`;
   const card = p => `<article class="card" data-id="${p.id}">

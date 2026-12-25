@@ -1,5 +1,5 @@
 // Every product on the page. Edit names, prices and images here.
-// w and h are the size the picture is shown at in the design.
+// w and h are the size the picture is shown at in the design; y pins a tall one that far from the top.
 window.NOBO = {
   trending: [
     { cat: "Smart Phones", name: "Samsung Galaxy S26 - 512gb 16gb Ram", price: 987400, img: "samsung-galaxy-s26-512gb-16gb-ra", w: 160, h: 160 },
@@ -7,13 +7,13 @@ window.NOBO = {
     { cat: "Kiddies", name: "Graco Baby Car Seat", price: 987400, img: "car-seat-1", w: 116, h: 155 },
     { cat: "Health & Wellness", name: "Gold Standard 100mg Whey Protein", price: 987400, img: "gold-standard-100mg-whey-protein", w: 102, h: 150, tag: "Sale" },
     { cat: "Jewelries", name: "Silver Diamond Earings", price: 987400, img: "silver-diamond-earings", w: 180, h: 180, tag: "Sale", fav: true },
-    { cat: "TVs & Projectors", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "trending-item", w: 126, h: 160, tag: "Sale" },
+    { cat: "TVs & Projectors", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "smart-tv", w: 126, h: 160, tag: "Sale" },
     { cat: "Perfum & Fragrance", name: "Emporio Armani You - Perfume 16oz", price: 987400, img: "emporio-armani-you-perfume-16oz", w: 102, h: 160 },
     { cat: "Laptops & Computer", name: "Lenovo Thinkpad P15 G2 - 256gb SSD 16gb RAM", price: 987400, img: "lenovo-thinkpad-p15-g2-256gb-ssd", w: 136, h: 160, tag: "Sale", fav: true },
     { cat: "Printers and scanners", name: "Phillips X-T5 Scanner - Bluetooth Wireless Connection", price: 987400, img: "phillips-x-t5-scanner-bluetooth", w: 240, h: 180, tag: "Sale" },
-    { cat: "Kiddies", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "trending-item-2", w: 180, h: 180, tag: "Best Sellers" },
-    { cat: "Kiddies", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "trending-item-3", w: 160, h: 160 },
-    { cat: "TVs & Projectors", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "trending-item-4", w: 160, h: 160, tag: "Sale" },
+    { cat: "Kiddies", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "ride-on-car", w: 180, h: 180, tag: "Best Sellers" },
+    { cat: "Kiddies", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "high-chair", w: 160, h: 160 },
+    { cat: "TVs & Projectors", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "trending-tv", w: 160, h: 160, tag: "Sale" },
   ],
   health: [
     { cat: "Health & Wellness", name: "Optimum Nutrition Gold Standard 100% Whey Protein", price: 75000, img: "gold-standard-100mg-whey-protein", w: 102, h: 150 },
@@ -41,9 +41,9 @@ window.NOBO = {
   ],
   kids: [
     { cat: "Kiddies & Toys", name: "LEGO FIFA World Cup Trophy Set", price: 180400, img: "lego-fifa-world-cup-trophy-set", w: 144, h: 180 },
-    { cat: "Kiddies & Toys", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 190000, img: "kids-item", w: 163, h: 160, tag: "Sale" },
-    { cat: "Kiddies & Toys", name: "Soft Plush Teddy Bear – Large", price: 45000, img: "trending-item-2", w: 180, h: 180, tag: "Best Sellers" },
-    { cat: "Kiddies & Toys", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "kids-item-2", w: 113, h: 143, tag: "Sale", fav: true },
+    { cat: "Kiddies & Toys", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 190000, img: "roller-skates", w: 163, h: 160, tag: "Sale" },
+    { cat: "Kiddies & Toys", name: "Soft Plush Teddy Bear – Large", price: 45000, img: "ride-on-car", w: 180, h: 180, tag: "Best Sellers" },
+    { cat: "Kiddies & Toys", name: "55” 4k OLed Smart TV With Ultra Contrast & Dolby Vision", price: 987400, img: "teddy-bear", w: 113, h: 143, tag: "Sale", fav: true },
     { cat: "Kiddies & Toys", name: "Barbie Dreamhouse Doll & Playset", price: 119200, img: "barbie-dreamhouse-doll-playset", w: 163, h: 180 },
     { cat: "Kiddies & Toys", name: "Pink Electric Hoverboard With LED Lights", price: 227400, img: "pink-electric-hoverboard-with-le", w: 180, h: 180, tag: "Sale" },
   ],
@@ -64,7 +64,7 @@ window.NOBO = {
   baby: [
     { cat: "Baby Strollers & Carriers", name: "Nuna PIPA Urbn Infant Car Seat", price: 987400, img: "car-seat-1", w: 130, h: 174 },
     { cat: "Baby Strollers & Carriers", name: "Graco Infant Car Seat", price: 987400, img: "graco-infant-car-seat", w: 130, h: 179 },
-    { cat: "Baby Strollers & Carriers", name: "Joie Mimzi Snacker Highchair", price: 987400, img: "joie-mimzi-snacker-highchair", w: 130, h: 218 },
+    { cat: "Baby Strollers & Carriers", name: "Joie Mimzi Snacker Highchair", price: 987400, img: "joie-mimzi-snacker-highchair", w: 130, h: 218, y: 20 },
     { cat: "Baby Strollers & Carriers", name: "Nuna PIPA Urbn Infant Car Seat", price: 987400, img: "nuna-pipa-urbn-infant-car-seat", w: 130, h: 171 },
     { cat: "Baby Strollers & Carriers", name: "Ergobaby Omni Breeze Baby Carrier", price: 987400, img: "ergobaby-omni-breeze-baby-carrie", w: 130, h: 197 },
   ],
